@@ -1,31 +1,21 @@
 {
   "name": "EspHttpClient",
-  "version": "1.0.0",
-  "description": "A lightweight HTTP/HTTPS client library for ESP8266 and ESP32 with support for authentication, custom headers, and automatic redirects.",
+  "version": "1.1.0",
+  "description": "HTTP/HTTPS client ringan untuk ESP8266 dan ESP32 dengan redirect otomatis, header kustom, dan kode status. Cocok untuk kirim data ke Google Sheets.",
+  "keywords": ["ESP8266", "ESP32", "HTTP", "HTTPS", "REST", "Google Sheets", "WiFi"],
   "repository": {
     "type": "git",
     "url": "https://github.com/muhamad-bekti-wibowo/EspHttpClient"
   },
   "authors": [
-    {
-      "name": "Muhamad Bekti Wibowo",
-      "email": "",
-      "maintainer": true
-    }
+    { "name": "Muhamad Bekti Wibowo", "maintainer": true }
   ],
   "license": "MIT",
-  "frameworks": ["arduino"],
+  "frameworks": "arduino",
   "platforms": ["espressif8266", "espressif32"],
-  "keywords": [
-    "ESP8266",
-    "ESP32",
-    "HTTP",
-    "HTTPS",
-    "REST API",
-    "WiFi"
-  ],
-  "dependencies": {
-    "espressif/arduino-esp32": "*",
-    "espressif/arduino-esp8266": "*"
-  }
+  "headers": "EspHttpClient.h",
+  "examples": [
+    { "name": "BasicGet", "base": "examples/BasicGet", "files": ["BasicGet.ino"] },
+    { "name": "GoogleSheets", "base": "examples/GoogleSheets", "files": ["GoogleSheets.ino", "AppsScript.gs"] }
+  ]
 }

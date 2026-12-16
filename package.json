@@ -1,6 +1,6 @@
 {
   "name": "esp-http-client",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A lightweight HTTP/HTTPS client library for ESP8266 and ESP32 with support for authentication, custom headers, and automatic redirects.",
   "main": "EspHttpClient.h",
   "repository": {
